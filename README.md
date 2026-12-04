@@ -53,8 +53,12 @@ disk, not the apparent bloated size.
 Usage
 -----
 
-This script has been successfully tested under CentOS, Debian and macOS, both
-python2.7 and python 3.6.
+Requires Python 3 and GNU `du` (coreutils). The BSD `du` of macOS lacks the
+options `dude` needs; install coreutils with Homebrew and put its GNU tools
+first in `PATH`:
+
+    brew install coreutils
+    PATH="$(brew --prefix coreutils)/libexec/gnubin:$PATH" dude /usr/local
 
 As a short reference, call 
 
